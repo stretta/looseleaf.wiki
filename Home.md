@@ -1,3 +1,4 @@
 Welcome to the looseleaf wiki!
 
-https://github.com/stretta/looseleaf/wiki/Stretta-Scale-Rotation
+A repository of musical joy.
+This is where I'll put my future AMXDs and such. 
