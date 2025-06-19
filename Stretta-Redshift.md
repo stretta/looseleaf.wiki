@@ -5,3 +5,4 @@ The delayed event can be transposed via rotation, and the duration and velocity 
 Some applications
 * 'Smart' multivoice fugues
 * MIDI delay
+* modal arpeggiator
