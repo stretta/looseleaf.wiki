@@ -1,5 +1,5 @@
 Despite the name, the Stretta Risset Transform is a generator. Use this setup tutorial.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/SbAwuzxG2Hc?si=2ngnlvVFhJKKd27Z" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+https://www.youtube.com/watch?v=SbAwuzxG2Hc
 
 Always make your selections *exactly* one risset cycle (however many bars for one tampo ramp)
