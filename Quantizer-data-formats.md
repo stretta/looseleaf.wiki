@@ -1,8 +1,6 @@
 One thing you have to describe quite often with these tools is something that may be described as a pitch quantizer state. 
 
-One way of thinking about this is that you have an on/off state for 12 chromatic pitches, or a 12-bit number. 
-
-I call this the TTID for twelve tone id. As a single integer, this is a very compact form of this description, but it isn't the most user-friendly. 
+One way of thinking about this is that you have an on/off state for 12 chromatic pitches, or a 12-bit number. I call this the TTID for twelve tone id. An integer from 0-4095 describes every possible combination of pitches over an octave. As a single integer, this is a very compact form of this description, but it isn't the most user-friendly. There are times when list-based user interface may not be appropriate, or maybe you just have access to a number box - there are many applications where you might want to describe a set of pitches over an octave with a single integer. 
 
 One form convenient for describing scales in a data file, would be to use pitch class as a list. So, pitch class is a number from 0-11 describing C to B. A list of 0 2 4 5 7 9 11 describes a the pitches within a c major diatonic scale (but without a root, this description is incomplete. This is just a collection of pitch class ids) This is useful for dicts, where you can say, hey, give me a c major scale, and it returns the appropriate list. I call this pc format for pitch class
 
