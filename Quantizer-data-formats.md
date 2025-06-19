@@ -6,7 +6,7 @@ I call this the TTID for twelve tone id. As a single integer, this is a very com
 
 One form convenient for describing scales in a data file, would be to use pitch class as a list. So, pitch class is a number from 0-11 describing C to B. A list of 0 2 4 5 7 9 11 describes a the pitches within a c major diatonic scale (but without a root, this description is incomplete. This is just a collection of pitch class ids) This is useful for dicts, where you can say, hey, give me a c major scale, and it returns the appropriate list. I call this pc format for pitch class
 
-Another way of describing the scale would be an actual list of 12 bits. This is useful for setting the state of various user interfaces.
+Another way of describing the scale would be an actual list of 12 bits representing the on or off state of every pitch over an octave, starting at C. A list of 1 0 1 0 1 1 0 1 0 1 would describe the set of pitches that comprise a c major scale. This is useful for setting the state of various user interfaces. Simple list operations like rotation result in transposition.
 
 There are several abstractions I use here that exist from [the hin repository](https://github.com/stretta/hin) to convert between thsse formats
 
