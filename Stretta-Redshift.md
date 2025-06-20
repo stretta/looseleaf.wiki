@@ -6,3 +6,4 @@ Some applications
 * 'Smart' multivoice fugues
 * MIDI delay
 * modal arpeggiator
+* chord progression generator
