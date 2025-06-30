@@ -8,3 +8,4 @@ The chord name is preceded by the root note, so a C major 7 chord would be defin
 
 Available voicings differ by chord type, but generally all chord types should support root, 1st-inversion, 2nd-inversion
 
+https://www.youtube.com/watch?v=cz9V-LouYhM
