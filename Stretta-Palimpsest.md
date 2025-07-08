@@ -16,3 +16,5 @@ the rest of the grid is used for editing
 the scroll buttons light up as you approach the endpoints
 
 compatible with 128 and 256 varibright grids
+
+https://youtu.be/SqumJScYauw
